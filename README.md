@@ -37,7 +37,7 @@ Spring 애플리케이션을 컨테이너로 만들어 EKS에 배포하고, 쿠�
 
 - 새 서버가 볼륨 연결부터 앱 배포, 상태 확인까지 스스로 마치게 했습니다.
 - 비밀번호는 Parameter Store에서 읽고, 로그는 서버가 사라져도 남도록 구성했습니다.
-- JMeter로 부하를 걸어 서버가 자동으로 늘어나는 과정을 확인했습니다.
+- JMeter로 최대 500 RPS까지 부하를 걸어, 요청 수에 따라 서버가 2대에서 4대로 늘고 다시 줄어드는 것을 확인했습니다.
 
 `EC2 Auto Scaling` `ALB` `Tomcat` `SSM` `Lambda` `EventBridge` `JMeter`
 
@@ -52,6 +52,13 @@ Spring 애플리케이션을 컨테이너로 만들어 EKS에 배포하고, 쿠�
 | **IaC** | Terraform | GCP 로드밸런서, S3 버킷과 수명 주기 작성 |
 | **성능·모니터링** | k6, JMeter, JFR, Grafana, Prometheus | 부하 시험, 락과 스레드 분석, 대시보드 작성 |
 | **서버** | Linux, Nginx, Tomcat, Bash | systemd 종료 순서, 볼륨 연결, 로그 회전 |
+
+## 자격증
+
+| 자격증 | 취득 |
+|---|---|
+| AWS Certified Solutions Architect – Associate | 2026.11 |
+| 정보처리기사 | 2026.09 |
 
 ## 교육
 
