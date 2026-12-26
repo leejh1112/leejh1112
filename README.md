@@ -49,7 +49,7 @@ Spring 애플리케이션을 컨테이너로 만들어 EKS에 배포하고, 쿠�
 | **GCP** | GKE, Cloud SQL, HTTPS 로드밸런서 | 재해 복구용 배포 구성과 진입 경로 |
 | **컨테이너** | Docker, Kubernetes, Kustomize, Argo CD, Argo Rollouts | 이미지 작성, 클라우드별 설정 분리, 프로브와 PDB 조정 |
 | **확장** | KEDA, HPA, Karpenter | 요청 수·CPU 기준 확장, 노드 종류와 배치 조정 |
-| **IaC** | Terraform | GCP 로드밸런서, S3 버킷과 수명 주기 작성 |
+| **IaC** | Terraform | S3 버킷과 수명 주기 작성. GCP 로드밸런서 모듈은 팀원과 함께 작성 |
 | **성능·모니터링** | k6, JMeter, JFR, Grafana, Prometheus | 부하 시험, 락과 스레드 분석, 대시보드 작성 |
 | **서버** | Linux, Nginx, Tomcat, Bash | systemd 종료 순서, 볼륨 연결, 로그 회전 |
 
@@ -62,4 +62,8 @@ Spring 애플리케이션을 컨테이너로 만들어 EKS에 배포하고, 쿠�
 
 ## 교육
 
-**베스핀글로벌 KDT 멀티클라우드 취업실무과정 5기** · 2026.12 수료
+**AI MSP 베스핀글로벌의 멀티클라우드(AWS·Azure·GCP·NCP) 엔지니어 부트캠프 5기** · 2026.06 ~ 2026.12 (1,000시간)
+
+## 학력
+
+**경동대학교 컴퓨터공학과** · 2027.02 졸업 예정
