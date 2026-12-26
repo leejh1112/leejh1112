@@ -50,7 +50,7 @@ Spring 애플리케이션을 컨테이너로 만들어 EKS에 배포하고, 쿠�
 | **컨테이너** | Docker, Kubernetes, Kustomize, Argo CD, Argo Rollouts | 이미지 작성, 클라우드별 설정 분리, 프로브와 PDB 조정 |
 | **확장** | KEDA, HPA, Karpenter | 요청 수·CPU 기준 확장, 노드 종류와 배치 조정 |
 | **IaC** | Terraform | S3 버킷과 수명 주기 작성. GCP 로드밸런서 모듈은 팀원과 함께 작성 |
-| **성능** | k6, JMeter, JFR | 부하 시험, 락과 스레드 분석 |
+| **성능** | k6, JMeter | 부하 시험, 병목 원인 분석 |
 | **서버** | Linux, Nginx, Tomcat, Bash | systemd 종료 순서, 볼륨 연결, 로그 회전 |
 
 ## 자격증
